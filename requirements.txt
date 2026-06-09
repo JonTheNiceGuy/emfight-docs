@@ -1,0 +1,6 @@
+# Build the docs site:
+#   python -m venv .venv && . .venv/bin/activate
+#   pip install -r requirements.txt
+#   mkdocs serve      # live preview at http://127.0.0.1:8000
+#   mkdocs build      # render static site into ./site
+mkdocs-material>=9.5

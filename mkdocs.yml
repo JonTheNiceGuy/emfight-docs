@@ -1,0 +1,72 @@
+site_name: EMFight Docs
+site_description: >-
+  Design, security model, and traffic flows for EMFight — a Tildagon (ESP32)
+  badge fighting game and its leaderboard server.
+site_author: JonTheNiceGuy
+repo_url: https://github.com/JonTheNiceGuy/emfight-docs
+repo_name: JonTheNiceGuy/emfight-docs
+copyright: Released into the public domain (Unlicense).
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - toc.integrate
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Identity & accounts:
+      - The model: identity/overview.md
+      - Device registration: identity/registration.md
+      - Accounts & claiming: identity/accounts-and-claiming.md
+      - Process & traffic flows: identity/flows.md
+  - Security:
+      - Threat model & accepted risks: security/threat-model.md
+      - Transport security (TLS): security/transport.md
+      - Function reference map: security/reference-map.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Data model: architecture/data-model.md
+  - Gameplay:
+      - The fight lifecycle: gameplay/fights.md
+      - BLE "bump" discovery: gameplay/bump.md
+  - API:
+      - HTTP reference: api/reference.md
+  - Operations:
+      - Deployment: operations/deployment.md
+      - Moderation: operations/moderation.md

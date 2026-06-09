@@ -121,7 +121,7 @@ locked account's email via `submit_claim()` ([server][submit-claim]); a moderato
 verifies ownership in person and approves, which runs `recover_account()`
 ([server][recover]) to move the credentials across. Throwaway/abuse attempts are
 throttled (`claim_attempts` / `claim_blocked`). Full detail in
-[Operations › Moderation](../operations/moderation.md#account-claims--recovery).
+[Operations › Moderation](../operations/moderation.md#account-claims-recovery).
 
 ---
 
